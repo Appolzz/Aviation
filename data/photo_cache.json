@@ -21,5 +21,19 @@
     "link": "https://www.planespotters.net/photo/1991988/n76021-united-airlines-boeing-777-224er?utm_source=api",
     "photographer": "Yukino-JA8161",
     "cached_at": "2026-12-05T16:56:19.388247+00:00"
+  },
+  "N76054": {
+    "url": "https://t.plnspttrs.net/34815/1994399_2c3c57d5cc_280.jpg",
+    "thumbnail": "https://t.plnspttrs.net/34815/1994399_2c3c57d5cc_280.jpg",
+    "link": "https://www.planespotters.net/photo/1994399/n76054-united-airlines-boeing-767-424er?utm_source=api",
+    "photographer": "Steven Ma",
+    "cached_at": "2026-12-08T16:17:14.878268+00:00"
+  },
+  "N798UA": {
+    "url": "https://t.plnspttrs.net/23833/1993929_4f04e65751_280.jpg",
+    "thumbnail": "https://t.plnspttrs.net/23833/1993929_4f04e65751_280.jpg",
+    "link": "https://www.planespotters.net/photo/1993929/n798ua-united-airlines-boeing-777-222er?utm_source=api",
+    "photographer": "Nicholas Toto",
+    "cached_at": "2026-12-08T16:17:33.658830+00:00"
   }
 }
