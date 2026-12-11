@@ -35,5 +35,26 @@
     "link": "https://www.planespotters.net/photo/1993929/n798ua-united-airlines-boeing-777-222er?utm_source=api",
     "photographer": "Nicholas Toto",
     "cached_at": "2026-12-08T16:17:33.658830+00:00"
+  },
+  "N718TW": {
+    "url": "https://t.plnspttrs.net/10249/1990458_b7010839d0_280.jpg",
+    "thumbnail": "https://t.plnspttrs.net/10249/1990458_b7010839d0_280.jpg",
+    "link": "https://www.planespotters.net/photo/1990458/n718tw-delta-air-lines-boeing-757-231-wl?utm_source=api",
+    "photographer": "Tom Kunzendorf",
+    "cached_at": "2026-12-11T16:25:06.400586+00:00"
+  },
+  "N74007": {
+    "url": "https://t.plnspttrs.net/44335/1982857_9e474ddec0_280.jpg",
+    "thumbnail": "https://t.plnspttrs.net/44335/1982857_9e474ddec0_280.jpg",
+    "link": "https://www.planespotters.net/photo/1982857/n74007-united-airlines-boeing-777-224er?utm_source=api",
+    "photographer": "Tom_YA",
+    "cached_at": "2026-12-11T16:25:25.070224+00:00"
+  },
+  "N793UA": {
+    "url": "https://t.plnspttrs.net/22374/2008734_545959b39f_280.jpg",
+    "thumbnail": "https://t.plnspttrs.net/22374/2008734_545959b39f_280.jpg",
+    "link": "https://www.planespotters.net/photo/2008734/n793ua-united-airlines-boeing-777-222er?utm_source=api",
+    "photographer": "XPHNGB",
+    "cached_at": "2026-12-11T16:25:34.160300+00:00"
   }
 }
